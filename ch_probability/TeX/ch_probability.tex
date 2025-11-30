@@ -76,7 +76,7 @@
 	\[
 		\lim_{n\to\infty}\P(\hat p_n-p|<\epsilon) = 1.
 	\]
-	Both are true. The strong LLN is stronger (it says more, and it implies the weak LLN) but the strong LLN requires consideration of infinite sequences of outcomes, hence in applications it is sometimes conceptual ``overkill''.
+	Both are true. The strong LLN is stronger (it says more, and implies the weak LLN) but the strong LLN requires consideration of infinite sequences of outcomes, hence in applications it is sometimes conceptual ``overkill''.
 	For students familiar with $\epsilon$-$\delta$ proofs, we offer:
 	\begin{theorem}
 	The strong LLN implies the weak LLN.
@@ -97,7 +97,7 @@
 	\index{disjoint|(}
 	\index{mutually exclusive|(}
 
-	\term{Events} are \term{sets} of \term{outcomes}\footnote{The \emph{OpenIntro Statistics 3rd edition} text is not sufficiently clear on this important distinction, nor are many other statistics texts.}. You have perhaps encountered basic set theory in earlier mathematics courses.
+	\term{Events} are \term{sets} of \term{outcomes}\footnote{The \emph{OpenIntro Statistics 3rd edition} text is not sufficiently clear on this important distinction, nor are many other statistics texts.}. You may have encountered basic set theory in earlier mathematics courses.
 
 	Two events $A$ and $B$ are called \term{disjoint} or \term{mutually exclusive} if they cannot both happen in the sense that they have no outcome in their intersection $A\cap B$ (``$A$ and $B$'').
 	In this case we have $A\cap B=\emptyset$, the empty set. Thus, with $\cup$ or union meaning ``(inclusive) or'', the \term{Addition Rule} says
@@ -126,7 +126,7 @@
 
 	\index{event|(}
 
-	Statisticians rarely work with individual outcomes and instead consider \indexthis{\emph{sets}}{sets} or \indexthis{\emph{collections}}{collections} of outcomes. Let $A$ represent the event where a die roll results in \resp{1} or \resp{2} and $B$~represent the event that the result is a \resp{4} or a \resp{6}. We write $A$ as the set of outcomes $\{$\resp{1},~\resp{2}$\}$ and $B=\{$\resp{4}, \resp{6}$\}$. These sets are commonly called \termsub{events}{event}. Because $A$ and $B$ have no elements in common, they are disjoint events. $A$ and $B$ are represented in \Vref{disjointSets}.
+	Statisticians rarely work with individual outcomes, and instead consider \indexthis{\emph{sets}}{sets} or \indexthis{\emph{collections}}{collections} of outcomes. Let $A$ represent the event where a die roll results in \resp{1} or \resp{2}, and $B$~represent the event that the result is a \resp{4} or a \resp{6}. We write $A$ as the set of outcomes $\{$\resp{1},~\resp{2}$\}$ and $B=\{$\resp{4}, \resp{6}$\}$. These sets are commonly called \termsub{events}{event}. Because $A$ and $B$ have no elements in common, they are disjoint events. $A$ and $B$ are represented in \Vref{disjointSets}.
 
 	\begin{figure}%[hhh]
 	\centering
@@ -153,7 +153,7 @@
 	\end{termBox}
 
 	\begin{example}{Probability with two coins}%Thanks to Christian
-	Suppose we toss two coins. Let $A$ be the event that the 1st coin is heads, and $B$ the event that the 2nd coin is heads.
+	Suppose we toss two coins. Let $A$ be the event that the 1st coin is heads, and $B$ be the event that the 2nd coin is heads.
 	Then the probability that at least one coin is heads is $\P(A\cup B)=\P(A)+\P(B)-\P(A\cap B)=\frac12+\frac12-\frac14 = \frac34$.
 	\end{example}
 
@@ -357,7 +357,7 @@ The rule for complements also holds when an event and its complement are conditi
 If two events are independent, then knowing the outcome of one should provide no information about (\emph{the probability of!}) the other. We can show this is mathematically true using conditional probabilities.
 
 \begin{exercise}
-	Can you think of a situation where we have events $A$, $B$, $C$ such that $A$ and $B$ are independent, but nevertheless neither one is independent of $C$?\footnote{Let $A$ and $B$ be the events that two spouses win on their lottery tickets (assume they are playing different lotteries, so that $A$ and $B$ can be independent). Then $A$ and $B$ both influence the event $C$ that the family becomes richer than before.}
+	Can you think of a situation where we have events $A$, $B$, $C$ such that $A$ and $B$ are independent, but neither one is independent of $C$?\footnote{Let $A$ and $B$ be the events that two spouses win on their lottery tickets (assume they are playing different lotteries, so that $A$ and $B$ can be independent). Then $A$ and $B$ both influence the event $C$ that the family becomes richer than before.}
 \end{exercise}
 
 %\subsection{Tree diagrams}
@@ -404,7 +404,7 @@ where $A_2, A_3, \dots, A_k$ represent all other possible outcomes of the first 
 Bayes' Theorem is just a generalization of what we have done using tree diagrams. The numerator identifies the probability of getting both $A_1$ and $B$. The denominator is the marginal probability of getting $B$.
 This bottom component of the fraction appears long and complicated since we have to add up probabilities from
 all the different ways to get $B$. We always completed this step when using tree diagrams.
-However, we usually did it in a separate step, so it didn't seem as complex.
+However, we usually did it in a separate step, so it did not seem as complex.
 
 To apply Bayes' Theorem correctly, there are two preparatory steps:
 \begin{enumerate}
@@ -487,7 +487,7 @@ f_p(x)=1_{[0,1]}(x).
 \]
 This reflects us having no prior knowledge of what $p$ might be.
 Now $\P(X=1\mid p=p_0)$ is supposed to be $p_0$
-(even though $p=p_0$ is a probability-zero event, which leads to dividing by zero if we literally using it in conditional probability)
+(even though $p=p_0$ is a probability-zero event, which leads to dividing by zero if we are literally using it in conditional probability)
 because $\P(X=1)=p=p_0$ if $p=p_0$. So we get
 \[
 	f_p(p_0\mid X=1) = p_0 \cdot 1_{[0,1]}(p_0)/(1/2) = 2p_0\cdot 1_{[0,1]}(p_0).
